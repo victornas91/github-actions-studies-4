@@ -1,0 +1,11 @@
+[bandit]
+exclude_dirs = tests,venv
+skips = B101,B301
+
+target = src/
+output_format = json
+output_file = bandit_results.json
+
+# Security levels to consider as fails
+severity_level = HIGH, MEDIUM
+confidence_level = HIGH, MEDIUM
