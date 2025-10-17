@@ -1,2 +1,2 @@
-# github-actions-studies-3
-Practical studies about CI/CD automation, part 3 of 10
+# github-actions-studies-4
+Practical studies about CI/CD automation, part 4 of 10
